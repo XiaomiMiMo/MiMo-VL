@@ -54,7 +54,7 @@ Full evaluation results can be found [below](#full-evaluation-results).
 A thinking control capability that allows users to turn off the model's reasoning mode using the no_think parameter:
 - Thinking mode (default behavior): Full reasoning process visible with 100% control success rate;
 - Non-thinking mode: Direct responses without reasoning, with a 99.84% control success rate
-  
+
 #### ❤️ Enhanced User Experience
 
 Our internal VLM Arena ratings show meaningful improvement in real-world performance:
@@ -92,6 +92,7 @@ In summary, the Xiaomi SU7 appeals through its striking design, high-performance
 ```
 
 #### Full Evaluation Results
+
 <img src="./figures/metrics.jpeg" alt="Evaluation Results" width="768">
 
 #### Model Recommendation
@@ -103,9 +104,10 @@ Both versions of the MiMo-VL-7B-2508 model are now open-sourced on Hugging Face:
   - Users may perform SFT and RL based on this model. Compared to the previous SFT version, this model demonstrates higher RL stability.  
 
 #### Deployment Parameters
+
 - temperature=0.3, topp=0.95  
 - The system prompt is already set in `chat_template.json` and does not require additional configuration.
-  
+
 
 
 #### Thinking Control
@@ -117,8 +119,9 @@ Users can control the thinking mode by appending `/no_think` to queries:
   *"Identify the text in the image. /no_think"*. 
 
 ❗️Important: The `/no_think` command must be the very last part of user message, which means after `/no_think`, there shouldn't be any user content like image or video.
-  
+
 #### Placing Visual Input
+
 For prompts with a single image or video, always place the visual media before the text. For example:
 
 ✅ Good:
@@ -262,6 +265,8 @@ You are solely responsible for your use of XiaomiMiMo/MiMo-VL and any outputs, a
 
 This notice is an informational reminder only and does not amend the applicable model licence or impose additional licence conditions. The permissions granted under that licence remain unaffected. Nothing in this notice restricts uses permitted by applicable law, including applicable exceptions and limitations.
 
-### Usage enquiries and complaints
+### Usage enquiries, complaints and rights reservations
 
-[mimo-legal@xiaomi.com](mailto:mimo-legal@xiaomi.com). For information on submitting a complaint, please visit the https://mimo.xiaomi.com.
+[mimo-legal@xiaomi.com](mailto:mimo-legal@xiaomi.com) for usage enquiries and complaints. For details, please visit https://mimo.xiaomi.com/.
+You may also use the same address to opt out of having your works used for AI training.
+
